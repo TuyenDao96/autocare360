@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec list:*)",
+      "Bash(npm i:*)",
+      "Bash(openspec init:*)",
+      "Bash(dotnet new:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet build:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(dotnet tool:*)",
+      "Bash(dotnet ef:*)",
+      "Bash(openspec archive:*)",
+      "Bash(openspec --help)",
+      "mcp__auggie__codebase-retrieval",
+      "Bash(docker compose:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet run:*)",
+      "Bash(find E:/works/auto-care-360/garage-management/src/GarageManagement.Application -name *.cs)",
+      "Bash(find E:/works/auto-care-360/garage-management -name *.sql -o -name *seed* -o -name *Seed*)",
+      "Bash(xargs grep:*)",
+      "Bash(find E:/works/auto-care-360/garage-management -name docker-compose*.yml -o -name .env*)",
+      "Bash(find E:/works/auto-care-360/garage-management/frontend/src -name *.ts -o -name *.tsx)"
+    ]
+  }
+}

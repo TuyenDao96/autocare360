@@ -1,0 +1,15 @@
+{
+  "title": "Customers",
+  "fullName": "Full Name",
+  "phone": "Phone",
+  "email": "Email",
+  "address": "Address",
+  "notes": "Notes",
+  "createCustomer": "Add Customer",
+  "editCustomer": "Edit Customer",
+  "searchByPhone": "Search by phone",
+  "vehicles": "Vehicles",
+  "repairHistory": "Repair History",
+  "balance": "Outstanding Balance",
+  "noVehicles": "No vehicles yet"
+}

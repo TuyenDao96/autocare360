@@ -1,0 +1,65 @@
+# Production overrides for garage-management Helm chart
+# Usage: helm upgrade --install garage . -f values.yaml -f values-production.yaml
+
+api:
+  replicaCount: 3
+  image:
+    tag: "1.0.0"
+  autoscaling:
+    enabled: true
+    minReplicas: 3
+    maxReplicas: 10
+  resources:
+    requests:
+      cpu: 500m
+      memory: 512Mi
+    limits:
+      cpu: 2000m
+      memory: 1Gi
+
+worker:
+  replicaCount: 2
+  image:
+    tag: "1.0.0"
+  resources:
+    requests:
+      cpu: 500m
+      memory: 512Mi
+    limits:
+      cpu: 1000m
+      memory: 1Gi
+
+frontend:
+  replicaCount: 3
+  image:
+    tag: "1.0.0"
+
+postgresql:
+  persistence:
+    size: 100Gi
+    storageClass: "fast-ssd"
+
+minio:
+  persistence:
+    size: 500Gi
+    storageClass: "standard"
+
+redis:
+  persistence:
+    size: 10Gi
+    storageClass: "fast-ssd"
+
+ingress:
+  hosts:
+    - host: app.garage.yourdomain.com
+      paths:
+        - path: /api
+          pathType: Prefix
+          service: api
+        - path: /
+          pathType: Prefix
+          service: frontend
+  tls:
+    - secretName: garage-production-tls
+      hosts:
+        - app.garage.yourdomain.com

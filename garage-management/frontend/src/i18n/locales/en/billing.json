@@ -1,0 +1,29 @@
+{
+  "title": "Billing & Payments",
+  "invoices": "Invoices",
+  "invoiceNumber": "Invoice Number",
+  "totalAmount": "Total Amount",
+  "paidAmount": "Paid Amount",
+  "remainingBalance": "Remaining Balance",
+  "status": {
+    "Draft": "Draft",
+    "Issued": "Issued",
+    "Paid": "Paid",
+    "Partial": "Partial"
+  },
+  "generateInvoice": "Generate Invoice",
+  "issueInvoice": "Issue Invoice",
+  "recordPayment": "Record Payment",
+  "paymentMethod": {
+    "Cash": "Cash",
+    "BankTransfer": "Bank Transfer",
+    "Card": "Card",
+    "Other": "Other"
+  },
+  "payments": "Payments",
+  "debtReport": "Debt Report",
+  "outstandingBalance": "Outstanding Balance",
+  "printInvoice": "Print Invoice",
+  "overpayment": "Payment exceeds remaining balance",
+  "duplicateInvoice": "Invoice already exists for this repair order"
+}

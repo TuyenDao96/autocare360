@@ -1,0 +1,21 @@
+{
+  "title": "Inventory",
+  "parts": "Parts",
+  "partCode": "Part Code",
+  "partName": "Part Name",
+  "unit": "Unit",
+  "defaultPrice": "Default Price",
+  "lowStockThreshold": "Low Stock Threshold",
+  "currentStock": "Current Stock",
+  "stockIn": "Stock In",
+  "stockOut": "Stock Out",
+  "stockTransactions": "Stock Transactions",
+  "branchStock": "Branch Stock",
+  "lowStock": "Low Stock",
+  "createPart": "Add Part",
+  "editPart": "Edit Part",
+  "duplicateCode": "Part code already exists",
+  "insufficientStock": "Insufficient stock",
+  "quantity": "Quantity",
+  "type": "Transaction Type"
+}

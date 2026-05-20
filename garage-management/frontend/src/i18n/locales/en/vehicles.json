@@ -1,0 +1,16 @@
+{
+  "title": "Vehicles",
+  "plateNumber": "Plate Number",
+  "make": "Make",
+  "model": "Model",
+  "year": "Year",
+  "vin": "VIN",
+  "color": "Color",
+  "notes": "Notes",
+  "customer": "Owner",
+  "createVehicle": "Add Vehicle",
+  "editVehicle": "Edit Vehicle",
+  "searchByPlate": "Search by plate number",
+  "repairHistory": "Repair History",
+  "duplicatePlate": "Plate number already exists"
+}

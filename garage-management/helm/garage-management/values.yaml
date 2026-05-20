@@ -1,0 +1,134 @@
+global:
+  imageRegistry: ""
+  imagePullSecrets: []
+
+# API service
+api:
+  replicaCount: 2
+  image:
+    repository: your-registry/garage-management-api
+    tag: latest
+    pullPolicy: IfNotPresent
+  service:
+    type: ClusterIP
+    port: 80
+  resources:
+    requests:
+      cpu: 250m
+      memory: 256Mi
+    limits:
+      cpu: 1000m
+      memory: 512Mi
+  autoscaling:
+    enabled: true
+    minReplicas: 2
+    maxReplicas: 10
+    targetCPUUtilizationPercentage: 70
+  env:
+    ASPNETCORE_ENVIRONMENT: Production
+
+# Worker service (Hangfire)
+worker:
+  replicaCount: 1
+  image:
+    repository: your-registry/garage-management-api
+    tag: latest
+    pullPolicy: IfNotPresent
+  resources:
+    requests:
+      cpu: 250m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi
+  env:
+    DOTNET_RUNNING_AS_WORKER: "true"
+
+# Frontend (nginx)
+frontend:
+  replicaCount: 2
+  image:
+    repository: your-registry/garage-management-frontend
+    tag: latest
+    pullPolicy: IfNotPresent
+  service:
+    type: ClusterIP
+    port: 80
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+    limits:
+      cpu: 200m
+      memory: 128Mi
+
+# PostgreSQL
+postgresql:
+  enabled: true
+  image:
+    repository: postgres
+    tag: "16-alpine"
+  persistence:
+    enabled: true
+    size: 20Gi
+    storageClass: ""
+  auth:
+    database: garage_management
+    username: garage_user
+    existingSecret: garage-postgresql-secret
+    secretKeys:
+      userPasswordKey: password
+
+# MinIO
+minio:
+  enabled: true
+  image:
+    repository: minio/minio
+    tag: latest
+  persistence:
+    enabled: true
+    size: 50Gi
+    storageClass: ""
+  auth:
+    existingSecret: garage-minio-secret
+
+# Redis
+redis:
+  enabled: true
+  image:
+    repository: redis
+    tag: "7-alpine"
+  persistence:
+    enabled: true
+    size: 2Gi
+    storageClass: ""
+
+# Ingress
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/proxy-body-size: "50m"
+  hosts:
+    - host: app.garage.example.com
+      paths:
+        - path: /api
+          pathType: Prefix
+          service: api
+        - path: /
+          pathType: Prefix
+          service: frontend
+  tls:
+    - secretName: garage-tls
+      hosts:
+        - app.garage.example.com
+
+# ConfigMap values (non-secret)
+config:
+  minioEndpoint: "http://minio:9000"
+  minioBucket: "garage-files"
+
+# Secret references (must be created separately)
+secrets:
+  existingSecret: garage-app-secret

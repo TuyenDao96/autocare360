@@ -1,0 +1,15 @@
+{
+  "title": "Khách hàng",
+  "fullName": "Họ và tên",
+  "phone": "Số điện thoại",
+  "email": "Email",
+  "address": "Địa chỉ",
+  "notes": "Ghi chú",
+  "createCustomer": "Thêm khách hàng",
+  "editCustomer": "Sửa khách hàng",
+  "searchByPhone": "Tìm theo số điện thoại",
+  "vehicles": "Xe của khách",
+  "repairHistory": "Lịch sử sửa chữa",
+  "balance": "Công nợ",
+  "noVehicles": "Chưa có xe nào"
+}

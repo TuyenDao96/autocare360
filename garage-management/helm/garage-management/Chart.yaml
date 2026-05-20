@@ -1,0 +1,14 @@
+apiVersion: v2
+name: garage-management
+description: Garage Management SaaS Platform
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords:
+  - garage
+  - saas
+  - management
+home: https://github.com/your-org/garage-management
+maintainers:
+  - name: Platform Team
+    email: platform@garage.app

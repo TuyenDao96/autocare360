@@ -1,0 +1,21 @@
+{
+  "title": "Kho hàng",
+  "parts": "Phụ tùng",
+  "partCode": "Mã phụ tùng",
+  "partName": "Tên phụ tùng",
+  "unit": "Đơn vị",
+  "defaultPrice": "Giá mặc định",
+  "lowStockThreshold": "Ngưỡng cảnh báo tồn kho",
+  "currentStock": "Tồn kho hiện tại",
+  "stockIn": "Nhập kho",
+  "stockOut": "Xuất kho",
+  "stockTransactions": "Giao dịch kho",
+  "branchStock": "Tồn kho chi nhánh",
+  "lowStock": "Sắp hết hàng",
+  "createPart": "Thêm phụ tùng",
+  "editPart": "Sửa phụ tùng",
+  "duplicateCode": "Mã phụ tùng đã tồn tại",
+  "insufficientStock": "Không đủ tồn kho",
+  "quantity": "Số lượng",
+  "type": "Loại giao dịch"
+}

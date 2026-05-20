@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{247D4770-2C84-497B-A47C-2FD094C1902B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarageManagement.Domain", "src\GarageManagement.Domain\GarageManagement.Domain.csproj", "{7ECCAA63-3440-421F-AED6-2AF9BAC51B4E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarageManagement.Application", "src\GarageManagement.Application\GarageManagement.Application.csproj", "{4F8C124F-FA9F-4CDC-A592-BC98EDA8F104}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarageManagement.Infrastructure", "src\GarageManagement.Infrastructure\GarageManagement.Infrastructure.csproj", "{7503EAC7-590C-43DF-A07D-E502901CC31A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarageManagement.API", "src\GarageManagement.API\GarageManagement.API.csproj", "{A9AD120A-99BF-4507-8C1D-7F3D907712D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7ECCAA63-3440-421F-AED6-2AF9BAC51B4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7ECCAA63-3440-421F-AED6-2AF9BAC51B4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7ECCAA63-3440-421F-AED6-2AF9BAC51B4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7ECCAA63-3440-421F-AED6-2AF9BAC51B4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F8C124F-FA9F-4CDC-A592-BC98EDA8F104}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F8C124F-FA9F-4CDC-A592-BC98EDA8F104}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F8C124F-FA9F-4CDC-A592-BC98EDA8F104}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F8C124F-FA9F-4CDC-A592-BC98EDA8F104}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7503EAC7-590C-43DF-A07D-E502901CC31A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7503EAC7-590C-43DF-A07D-E502901CC31A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7503EAC7-590C-43DF-A07D-E502901CC31A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7503EAC7-590C-43DF-A07D-E502901CC31A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9AD120A-99BF-4507-8C1D-7F3D907712D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9AD120A-99BF-4507-8C1D-7F3D907712D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9AD120A-99BF-4507-8C1D-7F3D907712D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9AD120A-99BF-4507-8C1D-7F3D907712D5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7ECCAA63-3440-421F-AED6-2AF9BAC51B4E} = {247D4770-2C84-497B-A47C-2FD094C1902B}
+		{4F8C124F-FA9F-4CDC-A592-BC98EDA8F104} = {247D4770-2C84-497B-A47C-2FD094C1902B}
+		{7503EAC7-590C-43DF-A07D-E502901CC31A} = {247D4770-2C84-497B-A47C-2FD094C1902B}
+		{A9AD120A-99BF-4507-8C1D-7F3D907712D5} = {247D4770-2C84-497B-A47C-2FD094C1902B}
+	EndGlobalSection
+EndGlobal

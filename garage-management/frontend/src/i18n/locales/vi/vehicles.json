@@ -1,0 +1,16 @@
+{
+  "title": "Xe",
+  "plateNumber": "Biển số xe",
+  "make": "Hãng xe",
+  "model": "Dòng xe",
+  "year": "Năm sản xuất",
+  "vin": "Số VIN",
+  "color": "Màu sắc",
+  "notes": "Ghi chú",
+  "customer": "Chủ xe",
+  "createVehicle": "Thêm xe",
+  "editVehicle": "Sửa thông tin xe",
+  "searchByPlate": "Tìm theo biển số",
+  "repairHistory": "Lịch sử sửa chữa",
+  "duplicatePlate": "Biển số xe đã tồn tại"
+}

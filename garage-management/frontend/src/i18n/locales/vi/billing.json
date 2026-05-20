@@ -1,0 +1,29 @@
+{
+  "title": "Hóa đơn & Thanh toán",
+  "invoices": "Hóa đơn",
+  "invoiceNumber": "Số hóa đơn",
+  "totalAmount": "Tổng tiền",
+  "paidAmount": "Đã thanh toán",
+  "remainingBalance": "Còn lại",
+  "status": {
+    "Draft": "Nháp",
+    "Issued": "Đã xuất",
+    "Paid": "Đã thanh toán",
+    "Partial": "Thanh toán một phần"
+  },
+  "generateInvoice": "Tạo hóa đơn",
+  "issueInvoice": "Xuất hóa đơn",
+  "recordPayment": "Ghi nhận thanh toán",
+  "paymentMethod": {
+    "Cash": "Tiền mặt",
+    "BankTransfer": "Chuyển khoản",
+    "Card": "Thẻ",
+    "Other": "Khác"
+  },
+  "payments": "Thanh toán",
+  "debtReport": "Báo cáo công nợ",
+  "outstandingBalance": "Công nợ",
+  "printInvoice": "In hóa đơn",
+  "overpayment": "Số tiền vượt quá số dư còn lại",
+  "duplicateInvoice": "Hóa đơn đã tồn tại cho phiếu sửa chữa này"
+}
